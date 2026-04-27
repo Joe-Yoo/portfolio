@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { AnimatedSpan, Terminal, TypingAnimation } from "@/components/ui/terminal";
+import { ShineBorder } from "@/components/ui/shine-border";
+import { BorderBeam } from "@/components/ui/border-beam";
 
 export default function AboutPage() {
   return (
@@ -80,7 +82,8 @@ export default function AboutPage() {
       {/* Education */}
       <section className="flex flex-col gap-4">
         <h2 className="text-2xl font-semibold tracking-tight">Education</h2>
-        <div className="rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+        <div className="relative overflow-hidden rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+          <ShineBorder shineColor={["#a1a1aa", "#d4d4d8", "#ffffff"]} duration={10} />
           <div className="flex items-start justify-between gap-4">
             <p className="font-semibold">Georgia Institute of Technology</p>
             <span className="shrink-0 text-sm text-zinc-400">Atlanta, GA</span>
@@ -146,7 +149,8 @@ export default function AboutPage() {
               ],
             },
           ].map(({ company, location, roles }) => (
-            <div key={company} className="rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+            <div key={company} className="relative overflow-hidden rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+              <ShineBorder shineColor={["#a1a1aa", "#d4d4d8", "#ffffff"]} duration={12} />
               <div className="flex items-start justify-between gap-4 mb-3">
                 <p className="font-semibold">{company}</p>
                 <span className="shrink-0 text-sm text-zinc-400">{location}</span>
@@ -174,7 +178,8 @@ export default function AboutPage() {
       {/* Extracurriculars / Leadership */}
       <section className="flex flex-col gap-4">
         <h2 className="text-2xl font-semibold tracking-tight">Extracurriculars &amp; Leadership</h2>
-        <div className="rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+        <div className="relative overflow-hidden rounded-xl border border-zinc-200 p-5 dark:border-zinc-800">
+          <ShineBorder shineColor={["#a1a1aa", "#d4d4d8", "#ffffff"]} duration={14} />
           <div className="flex items-start justify-between gap-4 mb-3">
             <p className="font-semibold">Georgia Institute of Technology</p>
             <span className="shrink-0 text-sm text-zinc-400">Atlanta, GA</span>
@@ -238,8 +243,9 @@ export default function AboutPage() {
             <Link
               key={title}
               href="/projects"
-              className="group flex flex-col gap-3 rounded-xl border border-zinc-200 p-5 transition-colors hover:border-zinc-400 dark:border-zinc-800 dark:hover:border-zinc-600"
+              className="relative overflow-hidden group flex flex-col gap-3 rounded-xl border border-zinc-200 p-5 transition-colors hover:border-zinc-400 dark:border-zinc-800 dark:hover:border-zinc-600"
             >
+              <BorderBeam size={80} duration={8} />
               <p className="font-semibold group-hover:text-black dark:group-hover:text-white transition-colors">{title}</p>
               <p className="text-sm text-zinc-500 leading-relaxed dark:text-zinc-400">{description}</p>
               <div className="flex flex-wrap gap-2 mt-auto pt-1">
