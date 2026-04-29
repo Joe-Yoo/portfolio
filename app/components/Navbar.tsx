@@ -16,15 +16,15 @@ export default function Navbar() {
   const pathname = usePathname()
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-zinc-200 bg-white/90 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/90">
+    <header className="sticky top-0 z-50 w-full border-b border-slate-200 bg-white/90 backdrop-blur dark:border-white/10 dark:bg-slate-950/90">
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
-        <Link href="/" className="flex items-center gap-2.5 text-lg font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+        <Link href="/" className="flex items-center gap-2.5 text-lg font-semibold tracking-tight text-slate-900 dark:text-slate-50">
           <Image
             src={me}
             alt="Joe Yoo"
             width={32}
             height={32}
-            className="rounded-full object-cover"
+            className="rounded-full object-cover ring-2 ring-teal-200 dark:ring-teal-800"
           />
           Joseph Yoo
         </Link>
@@ -38,8 +38,8 @@ export default function Navbar() {
                 href={href}
                 className={`rounded-md px-3 py-1.5 text-sm font-medium transition-colors ${
                   isActive
-                    ? 'bg-zinc-100 text-zinc-900 dark:bg-zinc-800 dark:text-zinc-50'
-                    : 'text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-50'
+                    ? 'bg-teal-50 text-teal-700 dark:bg-teal-900/40 dark:text-teal-300'
+                    : 'text-slate-600 hover:bg-teal-50 hover:text-teal-700 dark:text-slate-400 dark:hover:bg-teal-900/30 dark:hover:text-teal-300'
                 }`}
               >
                 {label}
@@ -47,13 +47,13 @@ export default function Navbar() {
             )
           })}
 
-          <div className="ml-3 flex items-center gap-3 border-l border-zinc-200 pl-3 dark:border-zinc-700">
+          <div className="ml-3 flex items-center gap-3 border-l border-slate-200 pl-3 dark:border-white/10">
             <a
               href="https://github.com/Joe-Yoo"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="text-zinc-500 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-50"
+              className="text-slate-400 transition-colors hover:text-teal-600 dark:text-slate-500 dark:hover:text-teal-400"
             >
               <GitHubIcon />
             </a>
@@ -62,7 +62,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="text-zinc-500 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-50"
+              className="text-slate-400 transition-colors hover:text-teal-600 dark:text-slate-500 dark:hover:text-teal-400"
             >
               <LinkedInIcon />
             </a>

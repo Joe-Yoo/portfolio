@@ -60,10 +60,10 @@ export default function ProjectsPage() {
 
   return (
     <div className="mx-auto max-w-5xl px-6 py-20">
-      <h1 className="text-4xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
+      <h1 className="text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-50">
         Projects
       </h1>
-      <p className="mt-2 text-zinc-500 dark:text-zinc-400">
+      <p className="mt-2 text-slate-500 dark:text-slate-400">
         Things I&apos;ve built.
       </p>
 
@@ -72,22 +72,22 @@ export default function ProjectsPage() {
           <button
             key={id}
             onClick={() => setSelectedId(id)}
-            className="group flex flex-col gap-3 rounded-xl border border-zinc-200 p-6 text-left transition-colors hover:border-zinc-400 dark:border-zinc-800 dark:hover:border-zinc-600"
+            className="group flex flex-col gap-3 rounded-xl border border-slate-900 p-6 text-left transition-colors hover:border-teal-400 dark:border-slate-700 dark:hover:border-teal-500"
           >
             <div className="flex items-start justify-between gap-4">
-              <h2 className="font-semibold text-zinc-900 group-hover:text-black dark:text-zinc-50 dark:group-hover:text-white">
+              <h2 className="font-semibold text-slate-900 group-hover:text-teal-700 dark:text-slate-50 dark:group-hover:text-teal-300 transition-colors">
                 {title}
               </h2>
-              <span className="shrink-0 text-xs text-zinc-400">{period}</span>
+              <span className="shrink-0 text-xs text-slate-400">{period}</span>
             </div>
-            <p className="text-sm text-zinc-500 leading-relaxed dark:text-zinc-400">
+            <p className="text-sm text-slate-500 leading-relaxed dark:text-slate-400">
               {description}
             </p>
             <div className="flex flex-wrap gap-2 mt-auto pt-2">
               {tags.map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-medium text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400"
+                  className="rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-medium text-teal-700 dark:bg-teal-950/60 dark:text-teal-400"
                 >
                   {tag}
                 </span>
@@ -99,22 +99,22 @@ export default function ProjectsPage() {
 
       {active && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-4 backdrop-blur-sm"
           onClick={() => setSelectedId(null)}
         >
           <div
-            className="relative flex w-full max-w-2xl flex-col overflow-hidden rounded-xl bg-white shadow-2xl dark:bg-zinc-900"
+            className="relative flex w-full max-w-2xl flex-col overflow-hidden rounded-xl bg-white shadow-2xl dark:bg-slate-900"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="flex items-start justify-between gap-4 border-b border-zinc-200 px-6 py-4 dark:border-zinc-800">
+            <div className="flex items-start justify-between gap-4 border-b border-slate-900/20 px-6 py-4 dark:border-white/10">
               <div className="flex flex-col gap-1">
-                <span className="font-semibold text-zinc-900 dark:text-zinc-50">{active.title}</span>
-                <span className="text-xs text-zinc-400">{active.period}</span>
+                <span className="font-semibold text-slate-900 dark:text-slate-50">{active.title}</span>
+                <span className="text-xs text-slate-400">{active.period}</span>
               </div>
               <button
                 onClick={() => setSelectedId(null)}
-                className="mt-0.5 shrink-0 rounded-md p-1.5 text-zinc-500 transition-colors hover:bg-zinc-100 hover:text-zinc-900 dark:hover:bg-zinc-800 dark:hover:text-zinc-50"
+                className="mt-0.5 shrink-0 rounded-md p-1.5 text-slate-400 transition-colors hover:bg-teal-50 hover:text-teal-700 dark:hover:bg-teal-900/40 dark:hover:text-teal-300"
                 aria-label="Close"
               >
                 <X size={16} />
@@ -127,13 +127,13 @@ export default function ProjectsPage() {
                 {active.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="rounded-full bg-zinc-100 px-2.5 py-0.5 text-xs font-medium text-zinc-600 dark:bg-zinc-800 dark:text-zinc-400"
+                    className="rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-medium text-teal-700 dark:bg-teal-950/60 dark:text-teal-400"
                   >
                     {tag}
                   </span>
                 ))}
               </div>
-              <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">{active.detail}</p>
+              <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400">{active.detail}</p>
             </div>
           </div>
         </div>
